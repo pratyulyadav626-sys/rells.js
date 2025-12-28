@@ -61,7 +61,8 @@ section{
     background : linear-gradient(rgba(109, 107, 107, 0.111),rgba(0, 0, 0, 0.593));
     position: absolute;
     bottom: 0;
-    /* border-radius: 15px; */
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
 
 }
 .user{
